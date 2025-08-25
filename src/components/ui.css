@@ -1,0 +1,33 @@
+
+:root{
+  --bg:#0f172a; --soft:#111827; --card:#111827; --muted:#9ca3af; --text:#e5e7eb; --accent:#4f46e5; --line:#1f2937;
+}
+*{box-sizing:border-box}
+body,#root{margin:0;height:100%;background:var(--bg);color:var(--text);font-family:Inter,system-ui,Arial}
+.app-shell{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+.sidebar{background:#0b1220;border-right:1px solid var(--line);padding:20px;position:sticky;top:0;height:100vh}
+.brand{font-weight:700;font-size:18px;margin-bottom:18px}
+.nav{display:flex;flex-direction:column;gap:8px}
+.navlink{padding:10px 12px;border-radius:10px;text-decoration:none;color:var(--text);border:1px solid transparent}
+.navlink.active,.navlink:hover{background:#121a2d;border-color:#1e293b}
+.main{display:flex;flex-direction:column}
+.topbar{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:12px 18px;background:var(--soft)}
+.search{background:#0b1220;border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--text);min-width:260px}
+.user-tag{opacity:.8}
+.content{padding:22px;display:grid;gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 10px}
+.btn{background:var(--accent);border:none;color:white;padding:10px 14px;border-radius:10px;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid var(--line)}
+.input, .select, .textarea{
+  width:100%;background:#0b1220;border:1px solid var(--line);border-radius:10px;color:var(--text);
+  padding:10px 12px
+}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kv{display:flex;justify-content:space-between;gap:12px;border-top:1px dashed var(--line);padding-top:10px;margin-top:8px}
+.badge{border:1px solid var(--line);border-radius:999px;padding:6px 10px;display:inline-block;margin:4px 6px 0 0}
+.table{width:100%;border-collapse:separate;border-spacing:0 8px}
+.table tr{background:#0b1220}
+.table td,.table th{padding:12px 14px}
+.table th{opacity:.8;text-align:left}
